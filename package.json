@@ -1,0 +1,27 @@
+{
+  "name": "mcp-send-emails",
+  "version": "1.0.0",
+  "description": "resend emails",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "mcp-send-emails": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/index.ts",
+    "prepare": "npm run build"
+  },
+  "author": "Adams Contreras",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.21.0",
+    "resend": "^6.4.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
